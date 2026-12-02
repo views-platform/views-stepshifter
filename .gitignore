@@ -215,3 +215,5 @@ cython_debug/
 
 # investigation source inputs (PDF/HTML/draft md — not deliverables)
 reports/investigation_metrics_08062026/
+# Technical risk register: kept local only, not tracked
+reports/technical_risk_register.md
